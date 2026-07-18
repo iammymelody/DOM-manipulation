@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Tutorial</title>
+        <style>
+            .alert{
+                color: rgb(119, 92, 92);
+                background: rgb(30, 39, 30);
+                padding: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <H1 id="heading">welcome</H1>
+        <p> Hello</p>
+        <P>How are you?</P>
+
+        <script>
+            /* First step:- Do this step first*/
+            let div = document. createElement('div');
+            div.id = "paragragh";
+            div.className = "alert";
+            div.innerHTML = "<P>Congrats! You have created a div. </P>";
+            document.body.append(div);
+
+            /* Second Step:- Do this after completing first step*/
+            let heading = document.getElementById("heading");
+            heading.innerHTML = '&#128512;'
+
+            /* Third step:- Do this after completing second step*/
+            document.querySelector('header p').innerHTML = "<strong>Good Job</STRONG>";
+        </script>
+    </body>
+</html>
